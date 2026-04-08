@@ -1,0 +1,38 @@
+# Python缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 日志文件
+*.log
+
+# 数据库文件（运行时生成）
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 工作记忆（本地配置）
+.workbuddy/
+
+# 虚拟环境
+venv/
+env/
+ENV/
+
+# 测试覆盖
+.coverage
+htmlcov/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# Ollama缓存（如果有的话）
+.ollama/
